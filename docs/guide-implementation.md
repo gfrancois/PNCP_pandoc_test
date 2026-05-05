@@ -1,4 +1,4 @@
-<img src="docs/media/image1.png"
+<img src="media/image1.png"
 style="width:3.42917in;height:0.85278in" />
 
 |                          |
@@ -693,7 +693,7 @@ URL to access Production environment are like
 
 ## Communication partner and operator
 
-<img src="docs/media/image2.png" style="width:6.3in;height:2.56181in"
+<img src="media/image2.png" style="width:6.3in;height:2.56181in"
 alt="Une image contenant texte, capture d’écran, Police, diagramme Description générée automatiquement" />
 
 ### Communication partner
@@ -932,7 +932,7 @@ The (DC) value is constraint by the ISO15118 norm. It must be equals to
 one of the following values depending on the branch we are in: “OEM”,
 “MO”, “CPS”, “CPO”.
 
-<img src="docs/media/image3.png"
+<img src="media/image3.png"
 style="width:6.96118in;height:3.60827in"
 alt="Une image contenant texte, capture d’écran, diagramme Description générée automatiquement" />
 
@@ -1040,7 +1040,7 @@ associated intermediate SubCAs, this is why:
   validate the PC again before using it in a Contract Certificate
   Bundle.
 
-<img src="docs/media/image5.png"
+<img src="media/image5.png"
 style="width:6.29167in;height:2.30208in" />
 
 To obtain a leaf certificate and the linked SubCAs, Gireve recommends
@@ -1135,7 +1135,7 @@ The caller must generate a new key pair and issue a CSR from it to be
 able to perform a certificate renewal (this is called certificate
 rekeying. [See APPENDIX 1](#_APPENDIX_1:_About))
 
-<img src="docs/media/image6.png"
+<img src="media/image6.png"
 style="width:6.38214in;height:1.87313in" />
 
 ***<u>Note</u>**: A certificate can be rekeyed before expiration. In
@@ -1921,7 +1921,7 @@ be associated with the **<u>EMP-SPEC</u>**
 
 ### [<span id="_Creation_of_a" class="anchor"></span>Creation of a contract certificate and making it available in CCP for installation in EV.](#_List_of_events)
 
-[<img src="docs/media/image7.png"
+[<img src="media/image7.png"
 style="width:6.57534in;height:3.14302in" />](#_List_of_events)
 
 [To create a Contract Certificate and make it available for installation
@@ -2175,13 +2175,13 @@ revocation of a CC in Gireve CCP). Depending on the case, some of the
 PNCP services exposed by Gireve will take only one action or both
 actions.](#_List_of_events)
 
-[<img src="docs/media/image8.png"
+[<img src="media/image8.png"
 style="width:4.37386in;height:5.63703in"
 alt="Une image contenant texte, capture d’écran, Parallèle, diagramme Description générée automatiquement" />](#_List_of_events)
 
 #### [Option 1: Gireve created the contract certificate and the bundle.](#_List_of_events)
 
-[<img src="docs/media/image9.png"
+[<img src="media/image9.png"
 style="width:5.30597in;height:2.06578in"
 alt="Une image contenant texte, capture d’écran, Police, ligne Description générée automatiquement" />](#_List_of_events)
 
@@ -2224,7 +2224,7 @@ the request will be rejected.*](#_List_of_events)
 
 #### [Option 2: the eMSP generated the CC key pair and the certificate bundle.](#_List_of_events)
 
-[<img src="docs/media/image10.png"
+[<img src="media/image10.png"
 style="width:5.61194in;height:2.18754in"
 alt="Une image contenant texte, capture d’écran, Police, ligne Description générée automatiquement" />](#_List_of_events)
 
@@ -2471,7 +2471,7 @@ vehicle for Contract Certificate installation:](#_List_of_events)
 [[Get SCCBs by
 Certificate-Installation-Request](https://gireve-apis.stoplight.io/docs/pncp/m3c3u5t2098hj-get-scc-bs-by-certificate-installation-request)
 [Get SCCBs linked to
-PCID](https://gireve-apis.stoplight.io/docs/pncp/ke5ca08wey2mu-get-scc-bs-linked-to-pcid)<img src="docs/media/image11.png"
+PCID](https://gireve-apis.stoplight.io/docs/pncp/ke5ca08wey2mu-get-scc-bs-linked-to-pcid)<img src="media/image11.png"
 style="width:6.28371in;height:2.992in" />](#_List_of_events)
 
 ##### [Option 1: Using the Get SCCBs by Certificate-Installation-Request service.](#_List_of_events)
@@ -2759,7 +2759,7 @@ it.](#_List_of_events)
 
 ### [What is a digital certificate?](#_List_of_events)
 
-[<img src="docs/media/image12.png"
+[<img src="media/image12.png"
 style="width:3.37917in;height:4.41111in" />A digital certificate is a
 digital document used to verify the identity of a device or entity and
 establish secure communication over a network.](#_List_of_events)
@@ -2842,7 +2842,7 @@ forming the foundation of trust. Intermediate CAs, in turn, sign
 certificates of lower-level CAs or end entities. This chain of trust
 connects the Root CA to the leaf certificates.](#_List_of_events)
 
-[<img src="docs/media/image13.png"
+[<img src="media/image13.png"
 style="width:4.16597in;height:2.61944in" />](#_List_of_events)
 
 ### [\
@@ -2866,9 +2866,9 @@ authority. If any certificate in the chain fails to pass these checks,
 the entire chain is considered invalid, and the leaf certificate is not
 trusted.](#_List_of_events)
 
-[<img src="docs/media/image14.png"
+[<img src="media/image14.png"
 style="width:3.22361in;height:3.62986in"
-alt="Une image contenant texte Description générée automatiquement" /><img src="docs/media/image15.png"
+alt="Une image contenant texte Description générée automatiquement" /><img src="media/image15.png"
 style="width:3.26389in;height:3.84028in"
 alt="Une image contenant texte Description générée automatiquement" />
 **Example with a verified Certificate Chain** **Example with a
@@ -2976,7 +2976,7 @@ the messages and data exchanges needed to implement several use cases,
 including "Charging Process", "Authentication and authorization", and
 "Smart-charging and V2G".](#_List_of_events)
 
-[<img src="docs/media/image16.png"
+[<img src="media/image16.png"
 style="width:5.14722in;height:1.82222in"
 alt="Une image contenant texte, capture d’écran, Police, logiciel Description générée automatiquement" />](#_List_of_events)
 
@@ -3106,7 +3106,7 @@ Certificate”.](#_List_of_events)
 
 > [the “OEM-back-end → Vehicle” path.](#_List_of_events)
 
-[<img src="docs/media/image17.png" style="width:5.325in;height:1.10417in"
+[<img src="media/image17.png" style="width:5.325in;height:1.10417in"
 alt="Une image contenant capture d’écran Description générée automatiquement" />](#_List_of_events)
 
 [Figure 2 ISO-15118 and Plug & Charge ecosystem](#_List_of_events)
@@ -3119,14 +3119,14 @@ and Plug & Charge ecosystem”.](#_List_of_events)
 [The following table summarizes the main characteristics of the
 certificates, involved in ISO-15118 and Plug&Charge.](#_List_of_events)
 
-[<img src="docs/media/image18.emf"
+[<img src="media/image18.emf"
 style="width:7.08611in;height:1.00625in" />](#_List_of_events)
 
 [Table 1 ISO-15118 Certificates – Summary](#_List_of_events)
 
 ## [Roles and actors](#_List_of_events)
 
-[<img src="docs/media/image19.png"
+[<img src="media/image19.png"
 style="width:5.24514in;height:2.95694in" />](#_List_of_events)
 
 [Figure 3 - Plug&Charge ecosystem - Roles and actors](#_List_of_events)
@@ -3250,7 +3250,7 @@ installs the Contract certificate in the vehicleThe EV-User plugs its
 ISO-15118-ready vehicle on an ISO-15118-ready charging point.The CPO
 prepares an ISO-15118-ready Charging Station](#_List_of_events)
 
-[<img src="docs/media/image20.png"
+[<img src="media/image20.png"
 style="width:6.00625in;height:1.96319in" />](#_List_of_events)
 
 [Figure 4 - Main use-cases](#_List_of_events)
@@ -3273,7 +3273,7 @@ ecosystem.](#_List_of_events)
 provisioning certificate of the vehicle and make it available (as
 described in the table [***Erreur ! Source du renvoi
 introuvable.***](#_Ref101860171) page [**Erreur ! Signet non
-défini.**](#_Ref101860174)).<img src="docs/media/image21.png"
+défini.**](#_Ref101860174)).<img src="media/image21.png"
 style="width:5.50278in;height:2.9875in" />](#_List_of_events)
 
 [Figure 5 - The OEM/Car-maker produces an ISO-15118-ready
@@ -3320,7 +3320,7 @@ illustration).](#_List_of_events)
 
 [Generate the eMAId.](#_List_of_events)
 
-[<img src="docs/media/image22.png"
+[<img src="media/image22.png"
 style="width:5.50903in;height:3.08611in" />](#_List_of_events)
 
 [Figure 6 - The EV-User subscribes to an eMSP](#_List_of_events)
@@ -3350,7 +3350,7 @@ associated data elements.Package them in a “contract certificate
 bundle”Sign this bundle with a CPS entity attached to a V2G-RootCAMake
 the signed bundle available.](#_List_of_events)
 
-[<img src="docs/media/image23.png"
+[<img src="media/image23.png"
 style="width:5.50903in;height:3.07361in" />](#_List_of_events)
 
 [Figure 7 - The EV-User activates the Plug&Charge feature in its eMSP
@@ -3390,7 +3390,7 @@ charging point.](#_List_of_events)
 [We describe below the situation in which the Contract Certificate is
 transferred via the OEM’s back-end system.](#_List_of_events)
 
-[<img src="docs/media/image24.png"
+[<img src="media/image24.png"
 style="width:5.50903in;height:3.07361in" />](#_List_of_events)
 
 [Figure 8 - The OEM/Car-maker installs the Contract certificate in the
@@ -3433,7 +3433,7 @@ authorization is OK).](#_List_of_events)
 Charging Point, the Charging Point will try to get one and to transfer
 it to the vehicle.](#_List_of_events)
 
-[<img src="docs/media/image25.png"
+[<img src="media/image25.png"
 style="width:5.52153in;height:3.14722in" />](#_List_of_events)
 
 [Figure 9 - The EV-User plugs its ISO-15118-ready vehicle on an
@@ -3493,7 +3493,7 @@ défini.**](#_Ref101860174). The CPO must](#_List_of_events)
 [Generate the SECC certificate (as described in the table [***Erreur !
 Source du renvoi introuvable.***](#_Ref101860171) page [**Erreur !
 Signet non défini.**](#_Ref101860174)) Install the certificate in the
-SECC<img src="docs/media/image26.png"
+SECC<img src="media/image26.png"
 style="width:5.47222in;height:2.97569in" />](#_List_of_events)
 
 [The CPO backend system](#_List_of_events)
